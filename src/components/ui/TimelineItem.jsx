@@ -15,7 +15,7 @@ const TimelineItem = ({ item, last }) => {
 
       <div className="pb-10 sm:pb-12">
         <p className="text-xs font-semibold uppercase tracking-[0.15em] text-primary sm:text-sm">
-          {item.year}
+          {item.date}
         </p>
 
         <h3 className="mt-2 text-xl font-semibold leading-tight sm:text-2xl">

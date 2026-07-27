@@ -2,23 +2,26 @@ const about = {
   title: "About Me",
 
   description: `
-I'm a B.Sc. Information Technology student and Full Stack MERN Developer
-who enjoys building scalable, user-focused web applications.
+I'm a B.Sc. Information Technology graduate and Full Stack MERN Developer
+with a strong interest in backend development and building reliable web applications.
 
-My primary interest lies in backend development, REST APIs, authentication,
-and designing maintainable systems.
+I enjoy developing RESTful APIs, implementing secure authentication and authorization,
+designing scalable backend systems, and creating clean, responsive user interfaces.
 
-I'm currently expanding my skills in DevOps, Docker, AWS, and modern
-deployment workflows while preparing for software engineering roles at
-product-based companies.
+Recently, I deployed my full-stack MERN application on an Azure Virtual Machine using
+Docker and Nginx, gaining hands-on experience with Linux, cloud deployment, and
+containerization.
+
+I'm continuously improving my skills in backend development, DevOps, cloud technologies,
+and Data Structures & Algorithms while preparing for software engineering roles.
 `,
 
   highlights: [
-    "B.Sc. Information Technology Student",
+    "B.Sc. Information Technology Graduate (CGPA: 8.89/10)",
     "Full Stack MERN Developer",
     "Backend Development Enthusiast",
-    "Learning DevOps & Cloud",
-    "Building Scalable Web Applications",
+    "Docker, Azure VM & Nginx Deployment",
+    "Learning DevOps & Cloud Technologies",
   ],
 };
 

@@ -1,45 +1,58 @@
 const journey = [
   {
-    year: "2023",
+    date: "Jul 2023",
+    title: "Started Bachelor's Degree",
+    description:
+      "Started my Bachelor's degree in Information Technology at the University of Mumbai, building a strong foundation in programming, databases, operating systems, computer networks, and software engineering.",
+  },
+
+  {
+    date: "Nov 2024",
     title: "Started Web Development",
     description:
-      "Began learning HTML, CSS, JavaScript, and the fundamentals of web development.",
+      "Began learning HTML, CSS, JavaScript, and modern web development fundamentals by building small projects and strengthening my programming skills.",
   },
 
   {
-    year: "2024",
+    date: "Feb 2025",
     title: "Frontend Development",
     description:
-      "Built responsive user interfaces using React, Tailwind CSS, and modern JavaScript.",
+      "Learned React, Tailwind CSS, React Router, and modern JavaScript while creating responsive and interactive user interfaces with reusable components.",
   },
 
   {
-    year: "2025",
+    date: "Jun 2025",
     title: "Backend Development",
     description:
-      "Developed REST APIs using Node.js, Express, MongoDB, JWT authentication, and role-based authorization.",
+      "Developed RESTful APIs using Node.js, Express.js, MongoDB, JWT authentication, role-based authorization, and integrated Cloudinary for file uploads.",
   },
 
   {
-    year: "2025",
-    title: "Built Talent Pick",
+    date: "Nov 2025",
+    title: "Built TalentPick",
     description:
-      "Created a full-stack MERN Job Portal with recruiter and candidate dashboards, authentication, and Cloudinary integration.",
+      "Built TalentPick, a full-stack MERN job portal featuring secure authentication, recruiter and candidate dashboards, resume management, job applications, profile management, and responsive UI.",
   },
 
   {
-    year: "Present",
-    title: "Learning DevOps",
+    date: "Jan 2026",
+    title: "Deployment & DevOps",
     description:
-      "Exploring Docker, Nginx, VPS deployment, AWS, and production-ready application deployment.",
+      "Containerized TalentPick using Docker and deployed it on an Azure Virtual Machine with Nginx as a reverse proxy, gaining hands-on experience with Linux, cloud deployment, and server management.",
   },
 
   {
-    year: "Now",
-    title: "Preparing for Interviews",
+    date: "Jul 2026",
+    title: "Interview Preparation & Continuous Learning",
     description:
-      "Strengthening Data Structures & Algorithms, React, Node.js, and system fundamentals while building production-ready projects.",
+      "Continuously improving Data Structures & Algorithms, backend development, DevOps fundamentals, and communication skills while building practical projects and preparing for software engineering interviews.",
   },
+  {
+  date: "Next Goal",
+  title: "Software Engineer",
+  description:
+    "Seeking opportunities to contribute as a Full Stack MERN or Backend Developer while continuing to grow in DevOps and cloud technologies.",
+}
 ];
 
 export default journey;

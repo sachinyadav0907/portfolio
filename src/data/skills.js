@@ -1,16 +1,4 @@
 import {
-  FaReact,
-  FaNodeJs,
-  FaHtml5,
-  FaCss3Alt,
-  FaBootstrap,
-  FaGitAlt,
-  FaGithub,
-  FaDocker,
-  FaAws,
-} from "react-icons/fa";
-
-import {
   SiJavascript,
   SiTailwindcss,
   SiExpress,
@@ -21,8 +9,23 @@ import {
   SiVercel,
   SiRender,
   SiCloudinary,
-  SiDevdotto,
+  SiNginx,
 } from "react-icons/si";
+
+import { VscAzure } from "react-icons/vsc";
+
+
+import {
+  FaReact,
+  FaNodeJs,
+  FaHtml5,
+  FaCss3Alt,
+  FaGitAlt,
+  FaGithub,
+  FaDocker,
+  FaAws,
+  FaLinux,
+} from "react-icons/fa";
 
 const skills = [
   {
@@ -33,7 +36,6 @@ const skills = [
       { name: "HTML5", icon: FaHtml5, color: "#E34F26" },
       { name: "CSS3", icon: FaCss3Alt, color: "#1572B6" },
       { name: "Tailwind CSS", icon: SiTailwindcss, color: "#06B6D4" },
-      { name: "Bootstrap", icon: FaBootstrap, color: "#7952B3" },
     ],
   },
 
@@ -50,7 +52,7 @@ const skills = [
   },
 
   {
-    category: "Tools",
+    category: "Tools & Platforms",
     items: [
       { name: "Git", icon: FaGitAlt, color: "#F05032" },
       { name: "GitHub", icon: FaGithub, color: "#FFFFFF" },
@@ -66,7 +68,9 @@ const skills = [
     items: [
       { name: "Docker", icon: FaDocker, color: "#2496ED" },
       { name: "AWS", icon: FaAws, color: "#FF9900" },
-      { name: "DevOps", icon: SiDevdotto, color: "#0A0A0A" },
+      { name: "Azure", icon: VscAzure, color: "#0078D4" },
+      { name: "Linux", icon: FaLinux, color: "#FCC624" },
+      { name: "Nginx", icon: SiNginx, color: "#009639" },
     ],
   },
 ];

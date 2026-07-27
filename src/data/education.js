@@ -5,17 +5,17 @@ const education = {
 
   graduation: "Graduated • 2026",
 
-   cgpa: "CGPA: 8.89 / 10",
+  cgpa: "CGPA: 8.89 / 10",
 
   description:
-    "Graduated with a Bachelor's degree in Information Technology. Alongside my academic journey, I focused on building production-ready full-stack applications, strengthening backend development skills, and continuously learning modern software engineering practices.",
+    "Completed a Bachelor's degree in Information Technology while building full-stack MERN projects, strengthening backend development skills, and gaining hands-on experience with Docker, Nginx, cloud deployment, and modern software engineering practices.",
 
   focus: [
-    "Full Stack MERN Development",
-    "Backend Engineering",
-    "DevOps & Cloud Computing",
-    "Data Structures & Algorithms",
-  ],
+  "Full Stack MERN Development",
+  "Backend Development",
+  "Docker, Nginx & Cloud Deployment",
+  "Data Structures & Algorithms",
+],
 };
 
 export default education;
