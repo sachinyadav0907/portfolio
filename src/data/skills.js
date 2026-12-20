@@ -10,6 +10,7 @@ import {
   SiRender,
   SiCloudinary,
   SiNginx,
+  SiBootstrap,
 } from "react-icons/si";
 
 import { VscAzure } from "react-icons/vsc";
@@ -36,6 +37,7 @@ const skills = [
       { name: "HTML5", icon: FaHtml5, color: "#E34F26" },
       { name: "CSS3", icon: FaCss3Alt, color: "#1572B6" },
       { name: "Tailwind CSS", icon: SiTailwindcss, color: "#06B6D4" },
+      { name: "Bootstrap", icon: SiBootstrap, color: "#7952B3" },
     ],
   },
 

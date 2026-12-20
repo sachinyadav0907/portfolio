@@ -34,8 +34,8 @@ const contact = [
   },
   {
     title: "Resume",
-    value: "Download Resume",
-    link: "/resume/Sachin_Yadav_Full_Stack_Developer.pdf",
+    value: "Resume",
+    link: "/resume/Sachin_Yadav_Mern_Stack_Developer.pdf",
     icon: FaFileAlt,
   },
 ];

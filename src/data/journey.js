@@ -3,56 +3,71 @@ const journey = [
     date: "Jul 2023",
     title: "Started Bachelor's Degree",
     description:
-      "Started my Bachelor's degree in Information Technology at the University of Mumbai, building a strong foundation in programming, databases, operating systems, computer networks, and software engineering.",
+      "Started my Bachelor's degree in Information Technology, building a foundation in programming, databases, operating systems, and computer networks.",
   },
 
   {
     date: "Nov 2024",
     title: "Started Web Development",
     description:
-      "Began learning HTML, CSS, JavaScript, and modern web development fundamentals by building small projects and strengthening my programming skills.",
+      "Began learning HTML, CSS, JavaScript, and web development fundamentals through hands-on projects.",
   },
 
   {
     date: "Feb 2025",
     title: "Frontend Development",
     description:
-      "Learned React, Tailwind CSS, React Router, and modern JavaScript while creating responsive and interactive user interfaces with reusable components.",
+      "Learned React, Tailwind CSS, React Router, and modern JavaScript while building responsive and interactive web applications.",
   },
 
   {
     date: "Jun 2025",
     title: "Backend Development",
     description:
-      "Developed RESTful APIs using Node.js, Express.js, MongoDB, JWT authentication, role-based authorization, and integrated Cloudinary for file uploads.",
+      "Developed RESTful APIs using Node.js, Express.js, MongoDB, JWT authentication, role-based authorization, and Cloudinary.",
   },
 
   {
     date: "Nov 2025",
-    title: "Built TalentPick",
+    title: "Started Building TalentPick",
     description:
-      "Built TalentPick, a full-stack MERN job portal featuring secure authentication, recruiter and candidate dashboards, resume management, job applications, profile management, and responsive UI.",
+      "Started developing TalentPick, a full-stack MERN job portal featuring recruiter and candidate dashboards, authentication, resume management, and job applications.",
   },
 
   {
-    date: "Jan 2026",
-    title: "Deployment & DevOps",
+    date: "2026",
+    title: "Cloud Deployment & DevOps",
     description:
-      "Containerized TalentPick using Docker and deployed it on an Azure Virtual Machine with Nginx as a reverse proxy, gaining hands-on experience with Linux, cloud deployment, and server management.",
+      "Containerized TalentPick using Docker and deployed it on an Azure Virtual Machine with Nginx, gaining practical experience in Linux, cloud deployment, and server management.",
   },
 
   {
-    date: "Jul 2026",
-    title: "Interview Preparation & Continuous Learning",
+    date: "May – Jul 2026",
+    title: "Project Development & GitHub",
     description:
-      "Continuously improving Data Structures & Algorithms, backend development, DevOps fundamentals, and communication skills while building practical projects and preparing for software engineering interviews.",
+      "Worked on personal projects, improved existing applications, and strengthened version control practices using Git and GitHub.",
   },
+
   {
-  date: "Next Goal",
-  title: "Software Engineer",
-  description:
-    "Seeking opportunities to contribute as a Full Stack MERN or Backend Developer while continuing to grow in DevOps and cloud technologies.",
-}
+    date: "2026",
+    title: "Graduated in Information Technology",
+    description:
+      "Completed my Bachelor's degree in Information Technology from the University of Mumbai with a CGPA of 8.89/10.",
+  },
+
+  {
+    date: "Present",
+    title: "Continuous Learning & Development",
+    description:
+      "Continuing to strengthen my full-stack development, backend engineering, DevOps fundamentals, and problem-solving skills while improving personal projects and preparing for software engineering opportunities.",
+  },
+
+  {
+    date: "Next Goal",
+    title: "Software Engineer",
+    description:
+      "Seeking an opportunity to contribute as a Full Stack or Backend Developer while growing my expertise in software engineering, DevOps, and cloud technologies.",
+  },
 ];
 
 export default journey;

@@ -59,12 +59,12 @@ const Hero = () => {
             <Button href="#projects">View Projects</Button>
 
             <Button
-              href="/resume/Sachin_Yadav_Full_Stack_Developer.pdf"
+              href="/resume/Sachin_Yadav_Mern_Stack_Developer.pdf"
               variant="secondary"
               target="_blank"
               rel="noopener noreferrer"
             >
-              Download Resume
+              Resume
             </Button>
           </motion.div>
 
